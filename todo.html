@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>할 일 목록 · 남궁동우의 포트폴리오</title>
+  <meta name="description" content="JavaScript 과제 ② — DOM과 이벤트로 만든 할 일 목록 앱">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="로고" width="40" height="40">
+      <span>남궁동우의 포트폴리오</span>
+    </a>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>JavaScript 과제 ② — 할 일 목록 앱</h1>
+    <p class="lead">DOM 조작과 이벤트로 만든 할 일 목록입니다. 새로고침해도 남아 있어요.</p>
+
+    <form id="todo-form" class="row">
+      <input id="todo-input" placeholder="할 일을 입력하세요" required>
+      <button type="submit">추가</button>
+    </form>
+    <p id="todo-count"></p>
+    <ul id="todo-list" class="todo-list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">← 홈으로</a></p>
+  </footer>
+  <script src="js/todo.js"></script>
+</body>
+</html>

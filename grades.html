@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>우리 반 성적표 · 남궁동우의 포트폴리오</title>
+  <meta name="description" content="JavaScript 과제 ① — 배열 메서드로 만든 성적표">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="로고" width="40" height="40">
+      <span>남궁동우의 포트폴리오</span>
+    </a>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>JavaScript 과제 ① — 우리 반 성적표</h1>
+    <p class="lead">배열 메서드(sort·forEach·reduce·filter)로 성적을 계산합니다.</p>
+
+    <section>
+      <h2>학생 추가</h2>
+      <form id="grade-form" class="row">
+        <input id="name" placeholder="이름" required>
+        <input id="score" type="number" min="0" max="100" placeholder="점수" required>
+        <button type="submit">추가</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>성적표</h2>
+      <p id="summary"></p>
+      <table>
+        <thead><tr><th>순위</th><th>이름</th><th>점수</th><th>등급</th></tr></thead>
+        <tbody id="grade-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">← 홈으로</a></p>
+  </footer>
+  <script src="js/grades.js"></script>
+</body>
+</html>

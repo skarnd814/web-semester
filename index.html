@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <!-- 실습 1: 배포용 head (charset·viewport·title·description·canonical + OG 6종) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>남궁동우의 포트폴리오</title>
+  <meta name="description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <link rel="canonical" href="https://skarnd814.github.io/web-semester/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="남궁동우의 포트폴리오">
+  <meta property="og:description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <meta property="og:image" content="https://skarnd814.github.io/web-semester/og-image.png">
+  <meta property="og:url" content="https://skarnd814.github.io/web-semester/">
+  <meta property="og:site_name" content="남궁동우의 포트폴리오">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- 실습 2: 경로는 /로 시작하지 않는 상대 경로, 파일명은 소문자 그대로 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="로고" width="40" height="40">
+      <span>남궁동우의 포트폴리오</span>
+    </a>
+    <nav>
+      <a href="index.html" aria-current="page">홈</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </header>
+
+  <!-- 실습 3: 한 학기 결과물 소개 (시맨틱 태그) -->
+  <main>
+    <h1>나의 웹프로그래밍 한 학기</h1>
+    <p class="lead">HTML·CSS·JavaScript로 만든 것을 모았습니다.</p>
+    <p>
+      <a class="button" href="https://skarnd814.github.io/web-semester/" target="_blank" rel="noopener">
+        내 결과물 보기 ↗
+      </a>
+    </p>
+
+    <section>
+      <h2>만든 것</h2>
+      <ul class="cards">
+        <li>나의 소개 카드 (HTML·CSS)</li>
+        <li>반응형 카드 목록 (Flexbox·Grid)</li>
+        <li><a href="grades.html">JavaScript 과제 ① — 우리 반 성적표</a></li>
+        <li><a href="todo.html">JavaScript 과제 ② — 할 일 목록 앱</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>사용 기술</h2>
+      <ul class="tags">
+        <li>HTML5 (시맨틱 마크업)</li>
+        <li>CSS3 (Flexbox, Grid, 미디어쿼리)</li>
+        <li>JavaScript (배열 메서드, DOM, 이벤트)</li>
+        <li>GitHub Pages 배포</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 남궁동우 · 한신대학교 웹프로그래밍</p>
+  </footer>
+</body>
+</html>
